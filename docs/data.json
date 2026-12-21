@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:36:23+05:30",
+  "updated_at": "2026-12-21T22:54:03+05:30",
   "vacancies": [
     {
       "id": "e28d8ee87b9b306589194cc6",
@@ -18,9 +18,30 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "ACTIVE",
       "days_left": 0
+    },
+    {
+      "id": "a234f6064f3350afca7c9ab3",
+      "source_id": "sbi",
+      "organization": "SBI",
+      "category": "Bank",
+      "scope": "All India",
+      "title": "Recruitment notice — personnel including officer",
+      "url": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+      "deadline": "2026-12-31",
+      "deadline_evidence": "ONLINE REGISTRATION OF APPLICATION & PAYMENT OF FEES: FROM 10.12.2026 TO 31.12.2026",
+      "date_note": "",
+      "opening_date": "2026-12-10",
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "ACTIVE",
+      "days_left": 10
     },
     {
       "id": "de2dd4a4a62827832737ba74",
@@ -39,7 +60,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -60,7 +81,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -81,7 +102,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -102,7 +123,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -144,7 +165,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -165,7 +186,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -186,7 +207,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -207,7 +228,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -228,7 +249,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -249,7 +270,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -291,7 +312,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -312,7 +333,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -333,7 +354,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -354,7 +375,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -375,7 +396,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -396,7 +417,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -417,7 +438,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -438,7 +459,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -459,7 +480,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -480,7 +501,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -501,7 +522,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -522,7 +543,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -543,7 +564,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -564,7 +585,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -585,7 +606,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -606,7 +627,7 @@
       "explicit_closed": false,
       "kind": "Eligibility exam",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -627,7 +648,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -648,7 +669,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "CLOSED",
       "days_left": null
     },
@@ -690,7 +711,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -711,7 +732,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -753,7 +774,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -774,7 +795,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -837,7 +858,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -858,7 +879,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -879,7 +900,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -900,7 +921,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -921,7 +942,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -942,7 +963,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -963,7 +984,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -984,7 +1005,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1005,7 +1026,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1026,7 +1047,28 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "REVIEW",
+      "days_left": null
+    },
+    {
+      "id": "5455fd854cdc88baf6bd9a50",
+      "source_id": "mnnit-nonfaculty",
+      "organization": "MNNIT non-teaching",
+      "category": "Institute / project",
+      "scope": "Uttar Pradesh",
+      "title": "First Statutes of the National Institutes of Technology (Amendment) Statutes, 2017",
+      "url": "https://mnnit.ac.in/images/newstories/2020/NIT_First_Statutes_Ammendment_2017.pdf",
+      "deadline": null,
+      "deadline_evidence": "",
+      "date_note": "Date not found, check notification",
+      "opening_date": null,
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1047,7 +1089,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1068,7 +1110,49 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "REVIEW",
+      "days_left": null
+    },
+    {
+      "id": "648d2038d033d04b37e7c15b",
+      "source_id": "mnnit-nonfaculty",
+      "organization": "MNNIT non-teaching",
+      "category": "Institute / project",
+      "scope": "Uttar Pradesh",
+      "title": "List of Provisionally Eligible Candidates and Not Eligible Candidates for the post of Registrar of the Institute.",
+      "url": "https://mnnit.ac.in/images/newstories/2024/Jobmnnit/List_of_Not_Eligible_Candidates.pdf",
+      "deadline": null,
+      "deadline_evidence": "",
+      "date_note": "Date not found, check notification",
+      "opening_date": null,
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "REVIEW",
+      "days_left": null
+    },
+    {
+      "id": "d877e2ad7ef1377ba53456b9",
+      "source_id": "mnnit-nonfaculty",
+      "organization": "MNNIT non-teaching",
+      "category": "Institute / project",
+      "scope": "Uttar Pradesh",
+      "title": "NIT Comprehensive Act-2012",
+      "url": "https://mnnit.ac.in/images/stories/NIT_Comprehensivev_Act_2012.pdf",
+      "deadline": null,
+      "deadline_evidence": "",
+      "date_note": "Date not found, check notification",
+      "opening_date": null,
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1089,7 +1173,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1110,7 +1194,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1131,7 +1215,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1152,7 +1236,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1173,7 +1257,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1194,7 +1278,49 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "REVIEW",
+      "days_left": null
+    },
+    {
+      "id": "9b3a8459a1eed55570d42c7f",
+      "source_id": "mnnit-nonfaculty",
+      "organization": "MNNIT non-teaching",
+      "category": "Institute / project",
+      "scope": "Uttar Pradesh",
+      "title": "Provisionally Eligible",
+      "url": "https://mnnit.ac.in/images/newstories/2024/Jobmnnit/Revised_List_of_Provisionally_Eligible_Candidates_-13.01.2025.pdf",
+      "deadline": null,
+      "deadline_evidence": "",
+      "date_note": "Date not found, check notification",
+      "opening_date": null,
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "REVIEW",
+      "days_left": null
+    },
+    {
+      "id": "ec9d1d1f459810b9bc6950b2",
+      "source_id": "mnnit-nonfaculty",
+      "organization": "MNNIT non-teaching",
+      "category": "Institute / project",
+      "scope": "Uttar Pradesh",
+      "title": "Provisionally Eligible",
+      "url": "https://mnnit.ac.in/images/newstories/2024/Jobmnnit/List_of_Provisionally_Eligible_Candidates.pdf",
+      "deadline": null,
+      "deadline_evidence": "",
+      "date_note": "Date not found, check notification",
+      "opening_date": null,
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1215,7 +1341,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1236,7 +1362,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1257,7 +1383,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1278,7 +1404,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1299,7 +1425,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1320,7 +1446,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1341,7 +1467,28 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
+      "status": "REVIEW",
+      "days_left": null
+    },
+    {
+      "id": "7581a3620cb985b106fbeaf0",
+      "source_id": "mnnit-nonfaculty",
+      "organization": "MNNIT non-teaching",
+      "category": "Institute / project",
+      "scope": "Uttar Pradesh",
+      "title": "Revised List of Provisionally Eligible Candidates and Not Eligible Candidates for the post of Registrar of the Institute.",
+      "url": "https://mnnit.ac.in/images/newstories/2024/Jobmnnit/Revised_List_of_Not_Eligible_Candidates_13.01.2025.pdf",
+      "deadline": null,
+      "deadline_evidence": "",
+      "date_note": "Date not found, check notification",
+      "opening_date": null,
+      "eligibility": "Eligibility unverified",
+      "education_evidence": "Read the official education and experience requirements.",
+      "explicit_closed": false,
+      "kind": "Recruitment notice",
+      "first_seen": "2026-12-21T22:54:03+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1362,7 +1509,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1383,7 +1530,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1404,7 +1551,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1425,7 +1572,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1446,7 +1593,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1467,7 +1614,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1488,7 +1635,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1509,7 +1656,7 @@
       "explicit_closed": false,
       "kind": "Eligibility exam",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1530,7 +1677,7 @@
       "explicit_closed": false,
       "kind": "Eligibility exam",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1551,7 +1698,7 @@
       "explicit_closed": false,
       "kind": "Eligibility exam",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1572,7 +1719,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1593,7 +1740,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1614,7 +1761,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1635,7 +1782,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1656,7 +1803,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1677,7 +1824,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1698,7 +1845,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1719,7 +1866,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1740,7 +1887,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     },
@@ -1761,7 +1908,7 @@
       "explicit_closed": false,
       "kind": "Recruitment notice",
       "first_seen": "2026-12-21T22:36:23+05:30",
-      "last_seen": "2026-12-21T22:36:23+05:30",
+      "last_seen": "2026-12-21T22:54:03+05:30",
       "status": "REVIEW",
       "days_left": null
     }
@@ -1779,7 +1926,7 @@
       "notes": [
         "ntpc.co.in: RuntimeError (Source disallows automated requests)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "powergrid",
@@ -1796,7 +1943,7 @@
         "powergrid.in: URLError (request or parsing failed)",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "bhel",
@@ -1811,7 +1958,7 @@
         "careers.bhel.in: RuntimeError (Source disallows automated requests)",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "bhel-career",
@@ -1826,7 +1973,7 @@
         "Dynamic portal; check source health and verify manually if listings are not visible.",
         "careers.bhel.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "sail",
@@ -1840,7 +1987,7 @@
       "notes": [
         "sailcareers.com: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "gail",
@@ -1856,7 +2003,7 @@
         "PDF has little/no extractable text (possibly scanned); review manually.",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "iocl",
@@ -1870,7 +2017,7 @@
       "notes": [
         "iocl.com: HTTPError (HTTP 307)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "ongc",
@@ -1885,7 +2032,7 @@
         "PDF has little/no extractable text (possibly scanned); review manually.",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "cil",
@@ -1900,7 +2047,7 @@
         "Portal starting point; may need a direct recruitment URL or manual review.",
         "www.coalindia.in: RuntimeError (Source disallows automated requests)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "hal",
@@ -1916,7 +2063,7 @@
         "No candidate links visible; dynamic/empty/changed listing needs manual review.",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "bel",
@@ -1930,7 +2077,7 @@
       "notes": [
         "bel-india.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "csl",
@@ -1945,7 +2092,7 @@
         "PDF has little/no extractable text (possibly scanned); review manually.",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "grse",
@@ -1959,7 +2106,7 @@
       "notes": [
         "www.grse.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "mdl",
@@ -1973,23 +2120,21 @@
       "notes": [
         "PDF has little/no extractable text (possibly scanned); review manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "ibps",
       "name": "IBPS SO",
       "url": "https://www.ibps.in/specialist-officers/",
       "scope": "All India",
-      "state": "PARTIAL",
-      "matches": 6,
-      "documents_checked": 9,
-      "pages_checked": 25,
+      "state": "NEEDS REVIEW",
+      "matches": 0,
+      "documents_checked": 0,
+      "pages_checked": 1,
       "notes": [
-        "www.ibps.in: URLError (request or parsing failed)",
-        "ibpsreg.ibps.in: HTTPError (HTTP 500)",
-        "Scan cap reached; older or lower-priority notices may be unchecked."
+        "www.ibps.in: URLError (request or parsing failed)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "sbi",
@@ -1997,14 +2142,15 @@
       "url": "https://sbi.bank.in/web/careers/current-openings",
       "scope": "All India",
       "state": "PARTIAL",
-      "matches": 0,
-      "documents_checked": 17,
+      "matches": 1,
+      "documents_checked": 22,
       "pages_checked": 25,
       "notes": [
         "sbi.bank.in: TimeoutError (request or parsing failed)",
+        "sbi.bank.in: URLError (request or parsing failed)",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "bob",
@@ -2019,7 +2165,7 @@
         "No candidate links visible; dynamic/empty/changed listing needs manual review.",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "union",
@@ -2034,7 +2180,7 @@
         "www.unionbankofindia.bank.in: InvalidURL (request or parsing failed)",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "upsc",
@@ -2048,7 +2194,7 @@
       "notes": [
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "uppsc",
@@ -2063,7 +2209,7 @@
         "Dynamic portal; check source health and verify manually if listings are not visible.",
         "PDF has little/no extractable text (possibly scanned); review manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "upsssc",
@@ -2078,7 +2224,7 @@
         "Portal starting point; may need a direct recruitment URL or manual review.",
         "upsssc.gov.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "labour",
@@ -2094,7 +2240,7 @@
         "No candidate links visible; dynamic/empty/changed listing needs manual review.",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "up-labour",
@@ -2109,7 +2255,7 @@
         "Portal starting point; may need a direct recruitment URL or manual review.",
         "uplabour.gov.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "vvgnli",
@@ -2123,7 +2269,7 @@
       "notes": [
         "vvgnli.gov.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "net",
@@ -2137,7 +2283,7 @@
       "notes": [
         "PDF has little/no extractable text (possibly scanned); review manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "aiims",
@@ -2153,7 +2299,7 @@
         "rrpdocuments.aiimsexams.ac.in: RuntimeError (Source disallows automated requests)",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "aiims-rbl",
@@ -2165,7 +2311,7 @@
       "documents_checked": 1,
       "pages_checked": 2,
       "notes": [],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "iitk",
@@ -2181,7 +2327,7 @@
         "web.iitk.ac.in: RuntimeError (robots.txt unavailable; skipped)",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "iitbhu",
@@ -2196,7 +2342,7 @@
         "PDF has little/no extractable text (possibly scanned); review manually.",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "iiml",
@@ -2213,7 +2359,7 @@
         "Scan cap reached; older or lower-priority notices may be unchecked.",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "mnnit",
@@ -2227,21 +2373,23 @@
       "notes": [
         "recruitments.mnnit.ac.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "mnnit-nonfaculty",
       "name": "MNNIT non-teaching",
       "url": "https://mnnit.ac.in/index.php/component/content/article?id=432%3Aregular-non-teaching-position",
       "scope": "Uttar Pradesh",
-      "state": "NEEDS REVIEW",
-      "matches": 0,
-      "documents_checked": 0,
-      "pages_checked": 1,
+      "state": "PARTIAL",
+      "matches": 6,
+      "documents_checked": 20,
+      "pages_checked": 25,
       "notes": [
-        "mnnit.ac.in: HTTPError (HTTP 403)"
+        "mnnit.ac.in: InvalidURL (request or parsing failed)",
+        "PDF has little/no extractable text (possibly scanned); review manually.",
+        "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "nhm-up",
@@ -2255,7 +2403,7 @@
       "notes": [
         "nhm.up.gov.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "nsdc",
@@ -2271,7 +2419,7 @@
         "No candidate links visible; dynamic/empty/changed listing needs manual review.",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "pnb",
@@ -2285,7 +2433,7 @@
       "notes": [
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "aiims-gkp",
@@ -2297,7 +2445,7 @@
       "documents_checked": 7,
       "pages_checked": 23,
       "notes": [],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "bhu",
@@ -2312,7 +2460,7 @@
         "No candidate links visible; dynamic/empty/changed listing needs manual review.",
         "No readable individual notices found; verify listing manually."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "allahabad-university",
@@ -2327,7 +2475,7 @@
         "Portal starting point; use source health and verify recruitment page manually if needed.",
         "Scan cap reached; older or lower-priority notices may be unchecked."
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     },
     {
       "id": "upessc",
@@ -2342,7 +2490,7 @@
         "Portal starting point; use source health and verify recruitment page manually if needed.",
         "www.upessc.up.gov.in: RuntimeError (robots.txt unavailable; skipped)"
       ],
-      "checked_at": "2026-12-21T22:36:23+05:30"
+      "checked_at": "2026-12-21T22:54:03+05:30"
     }
   ],
   "setup": false
