@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142b43"><meta name="description" content="Government HR recruitment notices in India, prioritising Uttar Pradesh.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="HR Vacancy Watch">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png">
+<title>HR Vacancy Watch</title>
+<style>
+:root{color-scheme:light;--nav:#142b43;--ink:#172b3a;--muted:#5e707c;--line:#dce5e9;--paper:#f3f6f7;--white:#fff;--teal:#09776c;--amber:#9a5709;--red:#ab372f;--shadow:0 4px 14px #12293d09}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.5}button,input,select{font:inherit}a{color:var(--teal)}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #29b5a8;outline-offset:3px}
+header{background:var(--nav);color:#fff;padding:22px 20px 24px}.shell{max-width:1020px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:#edf8f5;color:var(--teal);font-size:24px;font-weight:800}.brand h1{font-size:24px;letter-spacing:-.7px;margin:0;font-weight:750}.brand p{margin:1px 0 0;color:#b9cbd6;font-size:13px}.headline{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}.update{font-size:12px;color:#c6d8e0;text-align:right}.update strong{display:block;color:#fff;font-weight:600}
+main{padding:18px 20px 38px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}.stat{border:1px solid var(--line);border-radius:12px;background:white;padding:12px 15px;box-shadow:var(--shadow)}.stat strong{display:block;font-size:25px;line-height:1.1;letter-spacing:-.8px}.stat small{font-size:13px;color:var(--muted)}.stat.urgent strong{color:var(--red)}.stat.match strong{color:var(--teal)}
+.notice{padding:12px 14px;background:#fff8e8;border:1px solid #f2d9a6;border-radius:9px;margin:0 0 15px;color:#80500c;font-size:13px}.notice[hidden]{display:none}
+.controls{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow)}.tabs{display:flex;gap:5px;border-bottom:1px solid var(--line);margin-bottom:14px;overflow:auto}.tab{border:none;border-bottom:3px solid transparent;background:transparent;color:var(--muted);padding:9px 13px;font-weight:650;white-space:nowrap}.tab[aria-selected=true]{color:var(--teal);border-bottom-color:var(--teal)}.count{background:#e9f0f2;border-radius:12px;padding:2px 6px;font-size:11px;margin-left:3px;color:#42606a}.tab[aria-selected=true] .count{background:#d9f0eb;color:var(--teal)}.filters{display:grid;grid-template-columns:minmax(200px,1.65fr) 1fr 1fr 1.1fr;gap:9px}.input-wrap{position:relative}.input-wrap span{position:absolute;left:12px;top:9px;color:var(--muted);font-size:18px}.input-wrap input{padding-left:35px}input,select{width:100%;border:1px solid #cbd8dd;border-radius:8px;background:white;color:var(--ink);padding:9px 10px;min-height:42px;min-width:0}select{font-size:13px}.toolrow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 2px 7px;color:var(--muted);font-size:13px}.toolrow button{border:0;background:transparent;color:var(--teal);font-weight:650}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.job{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:var(--shadow);padding:16px;min-width:0}.jobtop{display:flex;justify-content:space-between;align-items:start;gap:12px}.org{font-weight:700;font-size:13px;color:#4a626f;overflow-wrap:anywhere}.scope{color:var(--muted);font-size:12px;margin-top:2px}.pill{border-radius:20px;padding:4px 9px;white-space:nowrap;font-size:11px;font-weight:750;background:#e7edf0;color:#52636e}.pill.active{background:#d9f2e9;color:#08754f}.pill.review{background:#fff0ce;color:#8f560a}.job h2{font-size:17px;line-height:1.35;letter-spacing:-.2px;margin:13px 0;overflow-wrap:anywhere}.deadline{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#f4f7f8;border-radius:9px;padding:11px 12px;margin-bottom:12px}.deadline small{color:var(--muted);display:block;font-size:11px}.deadline strong{font-size:14px}.days{font-size:12px;font-weight:700;color:var(--teal);white-space:nowrap}.days.urgent{color:var(--red)}.education{margin:0 0 12px;font-size:13px;color:var(--muted)}.education strong{display:block;color:var(--ink);font-size:14px;margin:3px 0}.education .fit{color:var(--teal)}details{font-size:12px;color:var(--muted);margin:0 0 13px}summary{cursor:pointer;font-weight:650;color:#4a6874}.evidence{margin:8px 0;overflow-wrap:anywhere}.actions{display:flex;gap:8px;align-items:center;margin-top:auto}.official{display:block;text-decoration:none;border-radius:8px;background:var(--nav);color:white;padding:10px 12px;flex:1;text-align:center;font-weight:650;font-size:13px}.official:hover{background:#203f59}.empty{border:1px dashed #b9ccd2;border-radius:14px;background:white;padding:36px 24px;text-align:center;grid-column:1/-1}.empty strong{font-size:18px}.empty p{color:var(--muted);max-width:460px;margin:8px auto 0}.sources{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.sources summary{font-size:14px;color:var(--ink);display:list-item}.sourceitem{padding:10px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:6px;align-items:start}.sourceitem a{font-size:13px;font-weight:650;text-decoration:none}.sourceitem p{grid-column:1/-1;margin:0;font-size:12px;overflow-wrap:anywhere}.foot{font-size:12px;color:var(--muted);margin-top:16px;text-align:center}
+@media(max-width:700px){header{padding:18px 16px}.headline{align-items:start;flex-direction:column;gap:10px}.update{text-align:left;display:flex;gap:5px;flex-wrap:wrap}.update strong{display:inline}main{padding:14px 13px 30px}.stat{padding:11px 8px}.stat strong{font-size:23px}.stat small{font-size:12px}.controls{padding:10px}.tab{padding:9px 8px;font-size:13px}.filters{grid-template-columns:1fr 1fr}.input-wrap{grid-column:1/-1}.filters select:last-child{grid-column:1/-1}.cards{grid-template-columns:1fr}.brand h1{font-size:22px}.job{padding:14px}.logo{width:40px;height:40px}}
+</style>
+</head>
+<body>
+<header><div class="shell headline"><div class="brand"><div class="logo" aria-hidden="true">✓</div><div><h1>HR Vacancy Watch</h1><p>Government opportunities · India &amp; Uttar Pradesh</p></div></div><div class="update">Last checked (IST) <strong id="updated">Not yet run</strong></div></div></header>
+<main class="shell">
+<div class="stats" aria-label="Vacancy summary"><div class="stat"><strong id="activeStat">—</strong><small>Active notices</small></div><div class="stat urgent"><strong id="urgentStat">—</strong><small>Due in 3 days</small></div><div class="stat match"><strong id="matchStat">—</strong><small>HR qualification matches</small></div></div>
+<div id="notice" class="notice" hidden></div>
+<section class="controls" aria-label="Vacancy filters">
+<div class="tabs" role="tablist" aria-label="Vacancy status">
+<button class="tab" role="tab" aria-selected="true" data-status="ACTIVE">Active <span class="count" id="countACTIVE">0</span></button>
+<button class="tab" role="tab" aria-selected="false" data-status="REVIEW">Needs review <span class="count" id="countREVIEW">0</span></button>
+<button class="tab" role="tab" aria-selected="false" data-status="CLOSED">Closed <span class="count" id="countCLOSED">0</span></button>
+</div>
+<div class="filters"><div class="input-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search title, organisation, HR…" aria-label="Search vacancies"></div>
+<select id="category" aria-label="Category"><option value="">All categories</option></select>
+<select id="scope" aria-label="Source scope"><option value="">All locations</option><option>Uttar Pradesh</option><option>All India</option></select>
+<select id="elig" aria-label="Education filter"><option value="">All education matches</option><option value="hr">HR-specific qualification</option><option value="other">Other / needs review</option><option value="exam">Eligibility exams</option></select></div>
+</section>
+<div class="toolrow"><span id="shown" role="status">Loading…</span><button id="clear">Clear filters</button></div>
+<div id="cards" class="cards" role="tabpanel" aria-label="Vacancies"></div>
+<details class="sources"><summary id="sourceSummary">Source coverage &amp; health</summary><div id="sourceList" style="margin-top:12px"></div></details>
+<div class="foot">Official notices only. Check the original advertisement, application cutoff time, experience, eligibility and corrigenda before applying. Source scope is not a guaranteed posting location.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let data={vacancies:[],sources:[],setup:true},tab='ACTIVE';
+const hrFit=r=>/^MBA\/PG HR specified|^HR-specialised/.test(r.eligibility||'');
+const todayIST=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).filter(p=>p.type!=='literal').reduce((a,p)=>(a[p.type]=p.value,a),{});
+function isoToday(){const t=todayIST();return t.year+'-'+t.month+'-'+t.day}
+function daysLeft(date){if(!date)return null;return Math.round((Date.parse(date+'T00:00:00Z')-Date.parse(isoToday()+'T00:00:00Z'))/86400000)}
+function status(r){if(r.explicit_closed||r.status_override==='CLOSED')return 'CLOSED';if(!r.deadline||r.opening_date&&r.opening_date>isoToday())return 'REVIEW';return daysLeft(r.deadline)>=0?'ACTIVE':'CLOSED'}
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+function dateFmt(iso){if(!iso)return 'Date not found, check notification';return new Date(iso+'T00:00:00Z').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})}
+function safeLink(url){try{const p=new URL(url);return ['https:','http:'].includes(p.protocol)?p.href:'#'}catch{return '#'}}
+function renderCard(r){
+ const st=status(r),d=daysLeft(r.deadline),article=el('article',undefined,'job');
+ const top=el('div',undefined,'jobtop'),orgwrap=el('div');orgwrap.append(el('div',r.organization,'org'),el('div',r.category+' · '+r.scope,'scope'));top.append(orgwrap,el('span',st==='REVIEW'?'NEEDS REVIEW':st,'pill '+st.toLowerCase()));article.append(top,el('h2',r.title));
+ const deadline=el('div',undefined,'deadline'),left=el('div');left.append(el('small','Last date to apply'),el('strong',dateFmt(r.deadline)));deadline.append(left);
+ if(st==='ACTIVE')deadline.append(el('span',d===0?'Due today':d+' day'+(d===1?'':'s')+' left','days'+(d<=3?' urgent':'')));
+ if(st==='REVIEW'&&r.opening_date&&r.opening_date>isoToday())deadline.append(el('span','Not yet open','days'));
+ article.append(deadline);
+ const edu=el('div',undefined,'education');edu.append(el('span','Education eligibility'),el('strong',r.eligibility||'Eligibility unverified',hrFit(r)?'fit':''),el('div',r.education_evidence||'Check the notification.'));article.append(edu);
+ const details=el('details');details.append(el('summary','Deadline evidence & tracking details'),el('div',r.deadline_evidence||r.date_note||'Date not found, check notification','evidence'));
+ if(r.date_note&&r.deadline_evidence)details.append(el('p',r.date_note,'evidence'));
+ if(r.first_seen)details.append(el('div','First detected: '+new Date(r.first_seen).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata'})));
+ if(r.last_seen)details.append(el('div','Last detected: '+new Date(r.last_seen).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata'})));
+ if(st==='ACTIVE'&&d===0)details.append(el('p','The actual cutoff may be before midnight; check the notice.'));
+ article.append(details);
+ const actions=el('div',undefined,'actions'),link=el('a','Official notification ↗','official');link.href=safeLink(r.url);link.target='_blank';link.rel='noopener noreferrer';actions.append(link);article.append(actions);return article
+}
+function render(){
+ const active=data.vacancies.filter(r=>status(r)==='ACTIVE');
+ $('activeStat').textContent=active.length;$('urgentStat').textContent=active.filter(r=>daysLeft(r.deadline)<=3).length;$('matchStat').textContent=active.filter(hrFit).length;
+ for(const s of ['ACTIVE','REVIEW','CLOSED'])$('count'+s).textContent=data.vacancies.filter(r=>status(r)===s).length;
+ const q=$('search').value.trim().toLowerCase(),cat=$('category').value,scope=$('scope').value,elig=$('elig').value;
+ const results=data.vacancies.filter(r=>status(r)===tab&&(!cat||r.category===cat)&&(!scope||r.scope===scope)&&(!elig||(elig==='hr'?hrFit(r):elig==='exam'?r.kind==='Eligibility exam':!hrFit(r)&&r.kind!=='Eligibility exam'))&&(!q||[r.title,r.organization,r.category,r.scope,r.eligibility,r.education_evidence].join(' ').toLowerCase().includes(q)));
+ results.sort((a,b)=>tab==='CLOSED'?(b.deadline||'').localeCompare(a.deadline||''):(a.deadline||'9999').localeCompare(b.deadline||'9999')||Number(hrFit(b))-Number(hrFit(a))||a.title.localeCompare(b.title));
+ $('shown').textContent=results.length+' notice'+(results.length!==1?'s':'')+' · '+(tab==='CLOSED'?'most recently closed':'nearest deadlines first');
+ const cards=$('cards');cards.replaceChildren();
+ if(!results.length){const empty=el('div',undefined,'empty');empty.append(el('strong',data.setup?'Waiting for the first scan':'No matching notices'),el('p',data.setup?'Finish GitHub setup and run the workflow. Results will appear here automatically.':'Try another tab or clear the filters. Check source health for pages that could not be read.'));cards.append(empty)}
+ else results.forEach(r=>cards.append(renderCard(r)));
+}
+function renderSources(){
+ const list=$('sourceList');list.replaceChildren();let partial=0;
+ data.sources.forEach(s=>{const row=el('div',undefined,'sourceitem'),a=el('a',s.name);a.href=safeLink(s.url);a.target='_blank';a.rel='noopener noreferrer';const checked=s.state==='CHECKED';if(!checked&&s.state!=='PAUSED')partial++;row.append(a,el('span',s.state,checked?'pill active':'pill review'),el('p',(s.matches||0)+' matched this scan'+(s.checked_at?' · '+new Date(s.checked_at).toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}):'')),...(s.notes||[]).map(n=>el('p',n)));list.append(row)});
+ $('sourceSummary').textContent='Source coverage & health · '+data.sources.length+' sources'+(partial?' · '+partial+' need attention':'');
+ if(!data.sources.length)list.append(el('p','No source health data yet.'));
+ const n=$('notice');
+ if(data.setup){n.textContent='Setup required: no live vacancies have been collected yet.';n.hidden=false}
+ else if(partial){n.textContent=partial+' source(s) need manual attention. Open source coverage below; missing notices are possible.';n.hidden=false}
+ if(data.updated_at){const age=(Date.now()-Date.parse(data.updated_at))/3600000;if(age>12){n.textContent='Tracker data is over 12 hours old. Check GitHub Actions and official pages for newer notices.';n.hidden=false}}
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.status;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',String(x===b)));render()}));
+['search','category','scope','elig'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+$('clear').addEventListener('click',()=>{['search','category','scope','elig'].forEach(id=>$(id).value='');render()});
+async function load(){try{const res=await fetch('data.json',{cache:'no-store'});if(!res.ok)throw Error('Unavailable');data=await res.json();$('updated').textContent=data.updated_at?new Date(data.updated_at).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',dateStyle:'medium',timeStyle:'short'}):'Not yet run';const current=$('category').value;$('category').replaceChildren(new Option('All categories',''));[...new Set(data.vacancies.map(r=>r.category))].sort().forEach(c=>$('category').add(new Option(c,c)));$('category').value=current;renderSources();render()}catch{$('notice').hidden=false;$('notice').textContent='Could not load vacancy data. Refresh or check GitHub Pages deployment.';$('shown').textContent='Data unavailable';}}
+load();setInterval(()=>{render();},60000);
+</script>
+</body></html>

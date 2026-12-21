@@ -1,0 +1,4 @@
+lxml>=5.3,<7
+pypdf>=5.4,<7
+PyYAML>=6.0.2,<7
+playwright>=1.48,<2

@@ -1,0 +1,445 @@
+# Edit this file in GitHub to change sites, keywords or settings.
+# These are official recruitment pages, not third-party job aggregators.
+settings:
+  timezone: Asia/Kolkata
+  reminder_days: 3
+  alert_unverified: true
+  # On first successful scan per site: send known active ads, not undated archives.
+  bootstrap_alert_unknown: false
+  max_notices_per_source: 24
+  max_listing_pages_per_source: 4
+  timeout_seconds: 12
+  workers: 5
+  max_telegram_messages_per_run: 30
+
+# Keywords are case-insensitive whole words/phrases. Generic "management trainee"
+# alone is not enough: the notice must contain HR/Personnel/IR or a relevant role.
+hr_keywords:
+  - HR
+  - HRM
+  - HRD
+  - Human Resources
+  - Human Resource
+  - Personnel Management
+  - Personnel Officer
+  - Personnel
+  - Industrial Relations
+  - Labour Welfare
+  - Labor Welfare
+  - Labour Welfare Officer
+  - Labour Enforcement Officer
+  - Welfare Officer
+  - Manpower Planning
+  - Talent Acquisition
+  - Learning and Development
+  - Employee Relations
+  - HR & IR
+  - IR
+role_keywords:
+  - Management Trainee
+  - Executive Trainee
+  - Officer Trainee
+  - HR Officer
+  - Specialist Officer
+  - Assistant Manager
+  - Deputy Manager
+  - Manager
+  - Executive
+  - Administrative Officer
+  - Administration Officer
+  - Assistant Registrar
+  - Registrar
+  - Labour Welfare Officer
+  - Labour Enforcement Officer
+  - Welfare Officer
+  - Assistant Professor
+  - Faculty
+  - Research Associate
+  - Junior Officer
+  - Trainee Officer
+  - Officer
+  - HR Consultant
+  - Personnel Officer
+
+# enabled: false pauses a source; add pages using the same structure.
+# location is scope, not the location of each advertised job.
+# mode: net = eligibility exam; teaching = management faculty matches.
+# kind: list = recruitment listing. Extra official hosts are explicitly allowed.
+sources:
+- id: ntpc
+  name: NTPC
+  category: PSU
+  location: All India
+  url: https://ntpc.co.in/jobs-ntpc
+  allowed_hosts:
+  - ntpc.co.in
+  - ntpccareers.net
+  enabled: true
+- id: powergrid
+  name: POWERGRID
+  category: PSU
+  location: All India
+  url: https://powergrid.in/en/job-opportunities
+  allowed_hosts:
+  - powergrid.in
+  enabled: true
+- id: bhel
+  name: BHEL
+  category: PSU
+  location: All India
+  url: https://bhel.com/recruitment
+  allowed_hosts:
+  - bhel.com
+  - careers.bhel.in
+  enabled: true
+- id: bhel-career
+  name: BHEL recruitment portal
+  category: PSU
+  location: All India
+  url: https://careers.bhel.in:8443/bhel/jsp/
+  allowed_hosts:
+  - bhel.in
+  enabled: true
+  render_js: true
+  note: Dynamic portal; check source health and verify manually if listings are not
+    visible.
+- id: sail
+  name: SAIL
+  category: PSU
+  location: All India
+  url: https://sailcareers.com/Default.aspx
+  allowed_hosts:
+  - sailcareers.com
+  - sail.co.in
+  enabled: true
+- id: gail
+  name: GAIL
+  category: PSU
+  location: All India
+  url: https://www.gailonline.com/Vacancies.html
+  allowed_hosts:
+  - gailonline.com
+  enabled: true
+  render_js: true
+- id: iocl
+  name: IndianOil
+  category: PSU
+  location: All India
+  url: https://iocl.com/latest-job-opening
+  allowed_hosts:
+  - iocl.com
+  enabled: true
+- id: ongc
+  name: ONGC
+  category: PSU
+  location: All India
+  url: https://ongcindia.com/en/web/eng/career/recruitment-notice
+  allowed_hosts:
+  - ongcindia.com
+  enabled: true
+- id: cil
+  name: Coal India
+  category: PSU
+  location: All India
+  url: https://www.coalindia.in/
+  allowed_hosts:
+  - coalindia.in
+  - d3u7ubx0okog7j.cloudfront.net
+  enabled: true
+  render_js: true
+  note: Portal starting point; may need a direct recruitment URL or manual review.
+- id: hal
+  name: HAL
+  category: PSU
+  location: All India
+  url: https://www.hal-india.co.in/career
+  allowed_hosts:
+  - hal-india.co.in
+  enabled: true
+  render_js: true
+  note: Dynamic portal; check source health and verify manually if listings are not
+    visible.
+- id: bel
+  name: BEL
+  category: PSU
+  location: All India
+  url: https://bel-india.in/job-notifications/
+  allowed_hosts:
+  - bel-india.in
+  enabled: true
+- id: csl
+  name: Cochin Shipyard
+  category: PSU
+  location: All India
+  url: https://cochinshipyard.in/Careers
+  allowed_hosts:
+  - cochinshipyard.in
+  enabled: true
+- id: grse
+  name: Garden Reach Shipbuilders
+  category: PSU
+  location: All India
+  url: https://www.grse.in/career/index
+  allowed_hosts:
+  - grse.in
+  enabled: true
+- id: mdl
+  name: Mazagon Dock
+  category: PSU
+  location: All India
+  url: https://mazagondock.in/English/career/Career-Executives
+  allowed_hosts:
+  - mazagondock.in
+  enabled: true
+  render_js: true
+- id: ibps
+  name: IBPS SO
+  category: Bank
+  location: All India
+  url: https://www.ibps.in/specialist-officers/
+  allowed_hosts:
+  - ibps.in
+  enabled: true
+- id: sbi
+  name: SBI
+  category: Bank
+  location: All India
+  url: https://sbi.bank.in/web/careers/current-openings
+  allowed_hosts:
+  - sbi.bank.in
+  - sbi.co.in
+  enabled: true
+  render_js: true
+- id: bob
+  name: Bank of Baroda
+  category: Bank
+  location: All India
+  url: https://bankofbaroda.bank.in/career/current-opportunities
+  allowed_hosts:
+  - bankofbaroda.bank.in
+  - bankofbaroda.in
+  enabled: true
+- id: union
+  name: Union Bank
+  category: Bank
+  location: All India
+  url: https://www.unionbankofindia.bank.in/en/common/recruitment
+  allowed_hosts:
+  - unionbankofindia.bank.in
+  - unionbankofindia.co.in
+  enabled: true
+- id: upsc
+  name: UPSC
+  category: Labour & welfare
+  location: All India
+  url: https://www.upsc.gov.in/advertisements/
+  allowed_hosts:
+  - upsc.gov.in
+  enabled: true
+- id: uppsc
+  name: UPPSC
+  category: Labour & welfare
+  location: Uttar Pradesh
+  url: https://uppsc.up.nic.in/CandidatePages/Notifications.aspx
+  allowed_hosts:
+  - uppsc.up.nic.in
+  enabled: true
+  render_js: true
+  note: Dynamic portal; check source health and verify manually if listings are not
+    visible.
+- id: upsssc
+  name: UPSSSC
+  category: Labour & welfare
+  location: Uttar Pradesh
+  url: https://upsssc.gov.in/
+  allowed_hosts:
+  - upsssc.gov.in
+  enabled: true
+  render_js: true
+  note: Portal starting point; may need a direct recruitment URL or manual review.
+- id: labour
+  name: Ministry of Labour & Employment
+  category: Labour & welfare
+  location: All India
+  url: https://www.labour.gov.in/
+  allowed_hosts:
+  - labour.gov.in
+  enabled: true
+  note: Portal starting point; may need a direct recruitment URL or manual review.
+- id: up-labour
+  name: UP Labour Department
+  category: Labour & welfare
+  location: Uttar Pradesh
+  url: https://uplabour.gov.in/
+  allowed_hosts:
+  - uplabour.gov.in
+  enabled: true
+  note: Portal starting point; may need a direct recruitment URL or manual review.
+- id: vvgnli
+  name: V.V. Giri National Labour Institute
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://vvgnli.gov.in/en/vacancies
+  allowed_hosts:
+  - vvgnli.gov.in
+  enabled: true
+- id: net
+  name: UGC NET Management
+  category: Teaching / exam
+  location: All India
+  url: https://ugcnet.nta.nic.in/
+  allowed_hosts:
+  - ugcnet.nta.nic.in
+  - nta.gov.in
+  - ugcnet.nta.ac.in
+  - cdnbbsr.s3waas.gov.in
+  enabled: true
+  mode: net
+- id: aiims
+  name: AIIMS New Delhi / CRE
+  category: Institute / project
+  location: All India
+  url: https://aiimsexams.ac.in/
+  allowed_hosts:
+  - aiimsexams.ac.in
+  - aiims.edu
+  enabled: true
+  render_js: true
+  note: Dynamic portal; check source health and verify manually if listings are not
+    visible.
+- id: aiims-rbl
+  name: AIIMS Raebareli
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://www.recruitment.aiimsrbl.edu.in/
+  allowed_hosts:
+  - aiimsrbl.edu.in
+  enabled: true
+- id: iitk
+  name: IIT Kanpur
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://iitk.ac.in/staff-vacancies
+  allowed_hosts:
+  - iitk.ac.in
+  enabled: true
+  mode: teaching
+- id: iitbhu
+  name: IIT (BHU)
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://www.iitbhu.ac.in/recruitment_nf
+  allowed_hosts:
+  - iitbhu.ac.in
+  enabled: true
+  mode: teaching
+- id: iiml
+  name: IIM Lucknow
+  category: Teaching / institute
+  location: Uttar Pradesh
+  url: https://iiml.ac.in/index.php/job-detail
+  allowed_hosts:
+  - iiml.ac.in
+  enabled: true
+  mode: teaching
+- id: mnnit
+  name: MNNIT Allahabad
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://recruitments.mnnit.ac.in/
+  allowed_hosts:
+  - mnnit.ac.in
+  enabled: true
+  mode: teaching
+- id: mnnit-nonfaculty
+  name: MNNIT non-teaching
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://mnnit.ac.in/index.php/component/content/article?id=432%3Aregular-non-teaching-position
+  allowed_hosts:
+  - mnnit.ac.in
+  enabled: true
+  mode: teaching
+- id: nhm-up
+  name: NHM Uttar Pradesh
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://nhm.up.gov.in/Home/Opportunities
+  allowed_hosts:
+  - nhm.up.gov.in
+  - upnrhm.gov.in
+  enabled: true
+- id: nsdc
+  name: NSDC
+  category: Institute / project
+  location: All India
+  url: https://careers.nsdcindia.org/jobs/Careers
+  allowed_hosts:
+  - nsdcindia.org
+  enabled: true
+  render_js: true
+  note: Dynamic portal; check source health and verify manually if listings are not
+    visible.
+
+- id: pnb
+  name: Punjab National Bank
+  category: Bank
+  location: All India
+  url: https://pnb.bank.in/Recruitments.aspx?frmapp=yes
+  allowed_hosts:
+  - pnb.bank.in
+  - pnbindia.in
+  enabled: true
+- id: aiims-gkp
+  name: AIIMS Gorakhpur
+  category: Institute / project
+  location: Uttar Pradesh
+  url: https://aiimsgorakhpur.edu.in/category/current-recruitment-notice/
+  allowed_hosts:
+  - aiimsgorakhpur.edu.in
+  enabled: true
+- id: bhu
+  name: Banaras Hindu University
+  category: Teaching / institute
+  location: Uttar Pradesh
+  url: https://www.bhu.ac.in/rac
+  allowed_hosts:
+  - bhu.ac.in
+  enabled: true
+  mode: teaching
+- id: allahabad-university
+  name: University of Allahabad
+  category: Teaching / institute
+  location: Uttar Pradesh
+  url: https://allduniv.ac.in/
+  allowed_hosts:
+  - allduniv.ac.in
+  enabled: true
+  mode: teaching
+  note: Portal starting point; use source health and verify recruitment page manually
+    if needed.
+- id: upessc
+  name: UP Education Service Selection Commission
+  category: Teaching / institute
+  location: Uttar Pradesh
+  url: https://www.upessc.up.gov.in/
+  allowed_hosts:
+  - upessc.up.gov.in
+  enabled: true
+  render_js: true
+  mode: teaching
+  note: Portal starting point; use source health and verify recruitment page manually
+    if needed.
+# Optional: add a notice manually or correct extracted fields using an official link.
+# Find the verified last date in the original notice; never enter an assumed date.
+# Use the same source_id and URL as the dashboard entry to update it.
+# Example (remove the leading # and replace all placeholders):
+# manual_notices:
+#   - source_id: ntpc
+#     url: https://ntpc.co.in/path-to-official-notice.pdf
+#     title: Executive Trainee (HR)
+#     deadline: "2027-01-31"
+#     eligibility: "HR-specialised degree accepted"
+#     education_evidence: "Copy the relevant qualification clause here."
+#     status_override: null  # use CLOSED only for confirmed cancellation/closure
+manual_notices: []
