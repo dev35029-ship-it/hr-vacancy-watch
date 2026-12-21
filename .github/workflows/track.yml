@@ -1,0 +1,94 @@
+name: Track HR vacancies and publish dashboard
+on:
+  workflow_dispatch:
+    inputs:
+      test_telegram:
+        description: "Send a test Telegram message only (no scraping or deployment)"
+        type: boolean
+        default: false
+      manual_only:
+        description: "Update manual notices/statuses only (skip live scan)"
+        type: boolean
+        default: false
+  # 06:17, 10:17, 14:17, 18:17, 22:17, 02:17 IST
+  schedule:
+    - cron: '47 0,4,8,12,16,20 * * *'
+concurrency:
+  group: vacancy-tracker
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test Telegram connection
+        if: ${{ inputs.test_telegram == true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python tracker.py --test-telegram
+      - name: Run parser tests
+        if: ${{ inputs.test_telegram != true }}
+        run: python -m unittest discover -s tests -v
+      - name: Install optional Chromium renderer
+        if: ${{ inputs.test_telegram != true && inputs.manual_only != true }}
+        run: python -m playwright install --with-deps chromium
+      - name: Scan notices and send alerts
+        if: ${{ inputs.test_telegram != true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MANUAL_ONLY: ${{ inputs.manual_only }}
+          TZ: Asia/Kolkata
+        run: |
+          if [ "$MANUAL_ONLY" = "true" ]; then
+            python tracker.py --manual-only
+          else
+            python tracker.py
+          fi
+      - name: Persist vacancy and alert history
+        if: ${{ inputs.test_telegram != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json docs/data.json
+          if git diff --cached --quiet; then
+            echo "No changes to save"
+          else
+            git commit -m "Update official HR vacancy watch"
+            git pull --rebase
+            git push
+          fi
+      - name: Configure GitHub Pages
+        if: ${{ inputs.test_telegram != true }}
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        if: ${{ inputs.test_telegram != true }}
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+  deploy:
+    if: ${{ inputs.test_telegram != true }}
+    needs: scan
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
